@@ -1,3 +1,10 @@
+import style from './Interests.module.css'
+
 export default function Interests() {
-    return <h1>This is the Interests component</h1>
+    return (
+        <>
+            <h1 className={style.h1}>Interest</h1>
+            <p className={style.p}>Scripture, Fitness, Cigars, Sourdough, Coffee</p>
+        </>
+    )
 }

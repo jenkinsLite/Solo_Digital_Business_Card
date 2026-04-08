@@ -1,0 +1,18 @@
+.h1, .p {
+    color: #F5F5F5;
+}
+
+.h1 {
+    align-self: start;
+    margin: 1rem 0 0 1rem;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.p {
+    align-self: start;
+    padding: 0 1rem;
+    margin-top: 0.25rem;
+    font-size: 0.65rem;
+    font-weight: 400;
+}

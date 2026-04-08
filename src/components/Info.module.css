@@ -1,0 +1,43 @@
+.img {
+    width: 20rem;
+    height: 20rem;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 0.625rem 0.625rem 0 0;
+}
+
+.h1 {
+    margin: 1rem 0 0.25rem 0;
+    color: #FFFFFF;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.h2 {
+    margin: 0 0 1rem 0;
+    color: #F3BF99;
+    font-size: 0.8rem;
+    font-weight: 400;
+}
+
+.a {
+    margin: 0 0 1rem 0;
+    color: #F5F5F5;
+    font-size: 0.65rem;
+    font-weight: 400;
+}
+
+.email {
+    margin: 0 auto;
+    width: 90%;
+    background-color: #FFFFFF;
+    padding: 0.5rem;
+    color: #374151;
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #D1D5DB;
+    border-radius: 0.4rem;
+}
+
